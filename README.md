@@ -14,6 +14,7 @@
 
 # Instructions
 - download the following Python Modules: Pygame, neat-python, sqlite3
+- Unzip [PROTOCOL.PONG.zip](https://github.com/g-hc-g/PROTOCOL-PONG/releases/download/v1.0.0/PROTOCOL.PONG.v1.0.0.zip)
 - Run database_server.py
 - Run PP2.py
 - Use WASD, Enter, Esc to navigate through whole program
