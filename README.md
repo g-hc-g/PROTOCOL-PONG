@@ -1,6 +1,9 @@
 # PROTOCOL PONG
 ![image alt](assets/TitlescreenPreview.png)
 ## 2024-25 A-Level Computer Science AQA NEA
+
+Built with Python3 + Pygame
+
 *PROTOCOL PONG takes place in a cyberpunk era, where the successor to classic "Computer Pong" - Pong 2 - holds high stakes all over the city*
 
 - 2 Paddles
