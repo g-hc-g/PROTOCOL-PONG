@@ -1,0 +1,37 @@
+[sound]
+Master Volume=20
+BGM Volume=20
+SFX Volume=20
+[input]
+P1 - Input Device='Keyboard'
+P2 - Input Device='Keyboard'
+P1 Stick Deadzone=3
+P2 Stick Deadzone=3
+P1 - Up=119
+P1 - Down=115
+P1 - Right=100
+P1 - Left=97
+P1 - Select=122
+P1 - Cancel=120
+P1 - GamePad - Up=11
+P1 - GamePad - Down=12
+P1 - GamePad - Right=10
+P1 - GamePad - Left=9
+P1 - GamePad - Select=0
+P1 - GamePad - Cancel=1
+P2 - Up=1073741906
+P2 - Down=1073741905
+P2 - Right=1073741903
+P2 - Left=1073741904
+P2 - Select=91
+P2 - Cancel=93
+P2 - GamePad - Up=11
+P2 - GamePad - Down=12
+P2 - GamePad - Right=10
+P2 - GamePad - Left=9
+P2 - GamePad - Select=0
+P2 - GamePad - Cancel=1
+[display]
+Resolution='1280x960'
+[gameplay]
+placeholder=False

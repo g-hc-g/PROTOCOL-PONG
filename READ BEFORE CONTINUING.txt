@@ -1,0 +1,24 @@
+
+INSTRUCTIONS:
+- download the following Python Modules: Pygame, neat-python, sqlite3
+- Run database_server.py
+- Run PP2.py
+- Use WASD, Enter, Esc to navigate through whole program
+- closing the window or using alt+F4 is safe (no coded UI for exiting)
+
+
+NOTES:
+section to clear any assumptions:
+- Program doesn't & won't have Mouse functionality
+- Controllers only work when connected to PC before running the program (dynamic controller connection hasn't been coded yet)
+- AI only knows how to move the paddle (cannot use abilities)
+- "Test Char" in the Character Roster is there to show off how the grid auto-explands when i add more characters in the future
+- Sound category of Settings is a placeholder for future volume settings 
+- Gameplay category of Settings is a placeholder for future gameplay settings 
+- in Input category of Settings, labelled buttons for Controller controls hasn't been coded yet (will only display respective numbers to each button)
+- Characters have no purpose in terms of changing gameplay yet (doesn't give perks or change abilities yet)
+_____________________________________________________________________________________
+BUGS:
+- fix joystick collisions when navigating menu (when more than one stick controlling menu)
+- Cursor Ability makes the ball slide on the borders instead of bouncing
+- Unknown Bug with Cannon Ability not scoring (when going against Relay Ability [may be more scenarios])
