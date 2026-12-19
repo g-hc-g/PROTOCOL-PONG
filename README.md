@@ -1,2 +1,15 @@
-# PROTOCOL-PONG
-2024-25 A-Level Computer Science AQA NEA
+# PROTOCOL PONG
+## 2024-25 A-Level Computer Science AQA NEA
+*PROTOCOL PONG takes place in a cyberpunk era, where the successor to classic "Computer Pong" - Pong 2 - holds high stakes all over the city*
+
+- 2 Paddles
+- 1 Ball
+- 6 Playable Characters
+- 18 Super Abilities
+
+# Instructions
+- download the following Python Modules: Pygame, neat-python, sqlite3
+- Run database_server.py
+- Run PP2.py
+- Use WASD, Enter, Esc to navigate through whole program
+- closing the window or using alt+F4 is safe (no coded UI for exiting)
