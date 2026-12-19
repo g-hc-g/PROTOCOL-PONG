@@ -1,4 +1,5 @@
 # PROTOCOL PONG
+![image alt](assets/TitlescreenPreview.png)
 ## 2024-25 A-Level Computer Science AQA NEA
 *PROTOCOL PONG takes place in a cyberpunk era, where the successor to classic "Computer Pong" - Pong 2 - holds high stakes all over the city*
 
@@ -13,3 +14,8 @@
 - Run PP2.py
 - Use WASD, Enter, Esc to navigate through whole program
 - closing the window or using alt+F4 is safe (no coded UI for exiting)
+
+# Screenshots
+![image alt](assets/GameplayPreview.png)
+![image alt](assets/CharSelectPreview.png)
+![image alt](assets/DeckSelectPreview.png)
